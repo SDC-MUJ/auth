@@ -148,6 +148,12 @@ projects:
       - InternetMadeCoder
       - Hardikgupta1709
 
+  ICMCGS:
+    repos:
+      - ICMCGS
+    maintainers:
+      - achintyajain1502
+
   ICBHST:
     repos:
       - ICBHST
