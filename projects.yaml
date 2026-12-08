@@ -153,6 +153,7 @@ projects:
       - ICMCGS
     maintainers:
       - achintyajain1502
+      - lyaxsho
 
   ICBHST:
     repos:
