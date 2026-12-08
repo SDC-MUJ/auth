@@ -1,4 +1,10 @@
 projects:
+  server-monitoring:
+    repos:
+      - server-monitoring
+    maintainers:
+      - UtkrishtThakur
+  
   event-management-system:
     repos:
       - CheckInIQ
@@ -50,7 +56,6 @@ projects:
     repos:
       - mentor-mentee
     maintainers:
-      - gauravbhindwar
       - ShivankG0EL
       - thecoderwithHat
       - DoctorDictator
@@ -62,7 +67,6 @@ projects:
     repos:
       - it-ticketing-system
     maintainers:
-      - gauravbhindwar
       - ShivankG0EL
       - thecoderwithHat
       - DoctorDictator
@@ -143,6 +147,12 @@ projects:
     maintainers:
       - InternetMadeCoder
       - Hardikgupta1709
+
+  ICMCGS:
+    repos:
+      - ICMCGS
+    maintainers:
+      - achintyajain1502
 
   ICBHST:
     repos:
