@@ -259,6 +259,10 @@ projects:
       - icetics
     maintainers:
       - Prasoonm11
+
+  devops-workflows:
+    repos:
+      - devops-workflows
       
 internal_team:
   project-manager:
