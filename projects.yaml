@@ -263,6 +263,11 @@ projects:
   devops-workflows:
     repos:
       - devops-workflows
+    maintainers:
+      - tusharb05
+      - vinayaktyagi10
+      - hunterterms
+      - UtkrishtThakur
       
 internal_team:
   project-manager:
